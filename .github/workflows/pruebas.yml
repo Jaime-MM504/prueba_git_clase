@@ -1,0 +1,14 @@
+name: Pruebas
+
+on: 
+	push: 
+		branches: [main]
+	pull_request:
+
+Jobs:
+	pruebas: 
+		runs-on: ubuntu-latest
+		steps:
+			- uses: actions/checkout@v4
+			- name: Ejecutar el programa
+			  run: python3 saludo.py
